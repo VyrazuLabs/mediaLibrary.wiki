@@ -12,5 +12,7 @@ This library contains the following methods:
 
 6. getThumbs() : Extract thumbs from the video……….and few more…
 
+FOR MORE DETAILS PLEASE VISIT: http://vyrazu.com/blog/ffmpeg-and-imagick-php-combined-library-for-image-and-video-manipulation/
+
 OWNER: VYRAZU LABS
 http://www.vyrazu.com
